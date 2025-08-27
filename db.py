@@ -5,11 +5,11 @@ import mariadb
 def get_connection():
     try:
         conn = mariadb.connect(
-            user="dbeaver",          # seu usuário MariaDB
+            user="root",          # seu usuário MariaDB
             password="123", # sua senha
             host="localhost",
             port=3306,
-            database="openalex"
+            database="TCC"
         )
         return conn
     except mariadb.Error as e:
